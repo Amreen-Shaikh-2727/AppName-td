@@ -3,24 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AppName</title>
+    <title>App</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    <div class="flex justify-around p-3 sticky top-0 z-50 bg-white">
-        <a href="" class="text-black font-bold text-2xl">🚀AppName</a>
+    <div class="flex justify-around p-2 sticky  z-50 bg-white">
+        <a href="" class="text-black font-bold text-2xl m-6">🚀AppName</a>
         <ul class="hidden md:flex text-black">
             <li class="m-6"><a href="">Features</a></li>
             <li class="m-6"><a href="">Pricing</a></li>
             <li class="m-6"><a href="">About</a></li>
             <li class="m-6"><a href="">Contacts</a></li>
-            <li>
+            <li class="m-6">
                 <button class="bg-blue-500 rounded text-white p-1">Get Started</button>
             </li>
         </ul>
         <button id="menu-btn" class="md:hidden" text-3xl>☰</button>
     </div>
-    <div id="mobile-menu" class="hidden bg-white shadow-xl xl:hidden">
+    <div id="mobile-menu" class="hidden bg-white shadow-xl md:hidden">
       <ul class="flex flex-col p-4">
         <li class="py-2"><a href="#">Features</a></li>
         <li class="py-2"><a href="#">Pricing</a></li>
@@ -34,7 +34,7 @@
       </ul>
     </div>
 
-    <section class="flex flex-col md:flex-row items-center justify-between items-center px-6 md:px-16 py-8 bg-linear-to-r from-blue-700 to-purple">
+    <section class="flex flex-col md:flex-row items-center justify-between items-center px-6 md:px-16 py-8 bg-gradient-to-r from-blue-500 to-purple-600">
         <div class="md:w-1/2 text-center md:text-left mt-10 md:mt-0">
             <h1 class="text-5xl text-white md:text-6xl font-bold mt-6 leading-tight">Build Amazing<br>Products<br>Faster</h1>
             <p class="text-white mt-6 text-lg">
@@ -100,10 +100,10 @@
 
 
     <script>
-        const menuBtn = document.getElementById("meny-btn");
+        const menuBtn = document.getElementById("menu-btn");
         const mobileMenu = document.getElementById("mobile-menu");
 
-        menuBtn.addEventListener("click", ()=> {
+        menuBtn.addEventListener("click", () => {
             mobileMenu.classList.toggle("hidden");
         });
     </script>
