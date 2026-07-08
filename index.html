@@ -1,128 +1,109 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AppName</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  </head>
-  <body>
+</head>
+<body>
     <div class="flex justify-around p-3 sticky top-0 z-50 bg-white">
-      <a href="" class="text-black font-bold text-2xl">🚀AppName</a>
-      <ul class="hidden xl:flex text-black">
-        <li class="mr-6"><a href="">Features</a></li>
-        <li class="mr-6"><a href="">Pricing</a></li>
-        <li class="mr-6"><a href="">About</a></li>
-        <li class="mr-6 pr-3"><a href="">Contacts</a></li>
-        <li>
-          <button class="bg-blue-500 rounded text-white p-1">
-            Get Started
-          </button>
-        </li>
-      </ul>
-      <button id="menu-btn" class="xl:hidden text-3xl">☰</button>
+        <a href="" class="text-black font-bold text-2xl">🚀AppName</a>
+        <ul class="hidden md:flex text-black">
+            <li class="m-6"><a href="">Features</a></li>
+            <li class="m-6"><a href="">Pricing</a></li>
+            <li class="m-6"><a href="">About</a></li>
+            <li class="m-6"><a href="">Contacts</a></li>
+            <li>
+                <button class="bg-blue-500 rounded text-white p-1">Get Started</button>
+            </li>
+        </ul>
+        <button id="menu-btn" class="md:hidden" text-3xl>☰</button>
     </div>
-    <div id="mobile-menu" class="hidden bg-white shadow-xl xl:hidden">
-      <ul class="flex flex-col p-4">
-        <li class="py-2"><a href="#">Features</a></li>
-        <li class="py-2"><a href="#">Pricing</a></li>
-        <li class="py-2"><a href="#">About</a></li>
-        <li class="py-2"><a href="#">Contact</a></li>
-        <li class="pt-4">
-          <button class="bg-blue-500 text-white px-4 py-2 rounded w-full">
-            Get Started
-          </button>
-        </li>
-      </ul>
+    <div id="mobile-menu" class="hidden bg-white shadow-xl md:hidden">
+        <ul>
+            <li class="py-2"><a href="">Features</a></li>
+            <li class="py-2"><a href="">Pricing</a></li>
+            <li class="py-2"><a href="">About</a></li>
+            <li class="py-2"><a href="">Contacts</a></li>
+            <li class="pt-4">
+                <button class="bg-blue-500 rounded text-white px-4 py-2 w-full">Get Started</button>
+            </li>
+        </ul>
     </div>
 
-    <section
-     class="flex flex-col xl:flex-row items-center justify-between px-6 xl:px-16 py-8 bg-linear-to-r
-      from-blue-700 to-purple"
-    >
-      <div class="md:w-1/2 text-center md:text-left mt-10 md:mt-0">
-        <h1 class="text-5xl text-white md:text-6xl font-bold mt-6 leading-tight">
-            Build Amazing <br>
-            <span class="text-white-600">Products <br> Faster</span>
-        </h1>
-        <p class="text-white mt-6 text-lg">
-            Create stunning websites faster than <br> ever with our powerful tools. <br>
-            Designed for developers, <br>startups, and businesses.
-        </p>
-
-         <div class="mt-8 p-3 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+    <section class="flex flex-col md:flex-row items-center justify-between items-center px-6 md:px-16 py-8 bg-linear-to-r from-blue-700 to-purple">
+        <div class="md:w-1/2 text-center md:text-left mt-10 md:mt-0">
+            <h1 class="text-5xl text-white md:text-6xl font-bold mt-6 leading-tight">Build Amazing<br>Products<br>Faster</h1>
+            <p class="text-white mt-6 text-lg">
+                Create stunning websites faster than <br> ever with our powerful tools. <br>
+                Designed for developers, <br>startups, and businesses.
+            </p>
+              <div class="mt-8 p-3 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
 
             <button class="bg-white text-blue-600 px-8 py-3 rounded-lg hover:bg-blue-700 hover:text-white">
                 Start Free Trial
             </button>
 
-            <button class="border border-gray-300 text-gray px-8 py-3 rounded-lg hover:bg-gray-100 ">
+            <button class="border border-gray-300 text-gray px-8 py-3 rounded-lg hover:bg-gray-100  ">
                 Watch Demo
             </button>
-
         </div>
-      </div>
-       <div class="md:w-1/2 flex justify-center">
-
-        <img
-            src="work.jpg"
-            class="w-full max-w-lg rounded-2xl shadow-2xl"
-        >
-
-    </div>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+            <img src="work.jpg" alt="work" class="w-full max-w-lg rounded-2xl shadow-2xl">
+        </div>
     </section>
-
-
     <section class="bg-gray-200 py-12 px-6">
-      <div class="flex p-2 justify-center">
-        <h3 class="text-3xl font-bold pb-4">Powerful Features</h3>
-      </div>
-      <!-- cards grid -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-2-6xl mx-auto">
-        <!-- card 1 -->
-        <div class="bg-white py-8 rounded-xl shadow-md text-center transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-           <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
-                ⚡
-            </div>
-            <h3 class="text-xl font-semibold mb-3">Lightning Fast</h3>
-            <p class="text-gray-600"> Optimized for speed and performance with blazing fast loading times.</p>
+        <div class="flex p-2 justify-center">
+            <h3 class="text-3xl font-bold pb-4">Powerful Features</h3>
         </div>
-        <!-- card 1 -->
-        <div class="bg-white p-7 rounded-xl shadow-md text-center transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-           <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
-                🔒
+        <!-- grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-2-6xl mx-auto">
+            <!-- card1 -->
+            <div class="bg-white py-8 rounded-xl shadow-md text-center transition duration-300 hover:-transition-y-2 hover:shadow-xl">
+                <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">⚡</div>
+                <h3 class="text-xl font-semibold mb-3">Lightining Fast</h3>
+                <p class="text-gray-600">
+                    Optimized for speed and prformance with blazing fast loading times.
+                </p>
             </div>
-            <h3 class="text-xl font-semibold mb-3">Secure</h3>
-            <p class="text-gray-600">            Enterprise-grade security to keep your data protected at all times.
-</p>
-        </div>
-        <!-- card 1 -->
-        <div class="bg-white p-7 rounded-xl shadow-md text-center transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-           <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
-                📈
-            </div>
-            <h3 class="text-xl font-semibold mb-3">Analytics</h3>
-            <p class="text-gray-600"> Gain valuable insights with real-time reports and smart dashboards.</p>
-        </div>
 
-      </div>
+            <!-- car2 -->
+              <div class="bg-white py-8 rounded-xl shadow-md text-center transition duration-300 hover:-transition-y-2 hover:shadow-xl">
+                <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">🔒</div>
+                <h3 class="text-xl font-semibold mb-3">Secure</h3>
+                <p class="text-gray-600">
+                    Enterprize-grade securty to keep your data protected at all times
+                </p>
+            </div>
+
+            <!-- car3 -->
+              <div class="bg-white py-8 rounded-xl shadow-md text-center transition duration-300 hover:-transition-y-2 hover:shadow-xl">
+                <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">📈</div>
+                <h3 class="text-xl font-semibold mb-3">Analytics</h3>
+                <p class="text-gray-600">
+                    Gain valuable insights with real-time reports and smart-dashboards.
+                </p>
+            </div>
+        </div>
     </section>
 
-    <footer class="bg-gray-800 p-8">
+   <footer class="bg-gray-800 p-8">
       <div class="flex justify-between flex-col sm:flex-row">
         <h5 class="text-white font-bold text-2xl">🚀AppName</h5>
         <p class="text-xl text-white">2026 AppName. All rights reserved</p>
       </div>
     </footer>
 
-    <script>
-      const menuBtn = document.getElementById("menu-btn");
-      const mobileMenu = document.getElementById("mobile-menu");
 
-      menuBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-      });
+    <script>
+        const menuBtn = document.getElementById("meny-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", ()=> {
+            mobileMenu.classList.toggle("hidden");
+        });
     </script>
-  </body>
+</body>
 </html>
